@@ -1,0 +1,3 @@
+generation,encoding,condition,seed,best_fitness,mean_fitness,median_fitness,valid_rate,fall_rate,mean_modules,mean_bricks,mean_hinges,mean_brick_length_mm,mean_path_efficiency,mean_forward_displacement,mean_controller_effort
+1,nde,evolved-per-brick-length,42,2.751953953279175,2.7685685033358434,2.7703603236722874,1.0,0.0,6.875,1.0,4.875,150.90793389827013,0.7706391983579164,0.03187207873899689,0.0221207713581113
+2,nde,evolved-per-brick-length,42,2.751953953279175,2.763235494645837,2.7657919147355035,1.0,0.0,7.0,1.0,5.0,148.0467589572072,0.6916940319632914,0.03708286548064631,0.022853772589809685

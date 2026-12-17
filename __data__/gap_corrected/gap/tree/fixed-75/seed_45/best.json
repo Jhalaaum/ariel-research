@@ -1,0 +1,179 @@
+{
+  "environment": "gap",
+  "encoding": "tree",
+  "condition": "fixed-75",
+  "seed": 45,
+  "fitness": 1.3449614733978719,
+  "metrics": {
+    "fitness": 1.3449614733978719,
+    "valid": true,
+    "forward_displacement": 0.705315977922387,
+    "lateral_displacement": 0.2303738245771732,
+    "final_distance_to_target": NaN,
+    "path_length": 0.8969834375958413,
+    "path_efficiency": 0.8272010768211077,
+    "mean_speed": 0.052763731623284786,
+    "min_z": 0.0980109676844091,
+    "z_range": 0.01036536208241845,
+    "fell": false,
+    "controller_effort": 0.025538632728835397,
+    "modules": 10,
+    "bricks": 1,
+    "hinges": 8,
+    "mean_brick_length_mm": 75.0,
+    "std_brick_length_mm": 0.0,
+    "min_brick_length_mm": 75.0,
+    "max_brick_length_mm": 75.0
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "2": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "3": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "4": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.08948853736911103
+        },
+        "5": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "6": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "8": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "9": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "10": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 0,
+          "child": 2,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 3,
+          "face": "LEFT"
+        },
+        {
+          "parent": 2,
+          "child": 4,
+          "face": "FRONT"
+        },
+        {
+          "parent": 3,
+          "child": 5,
+          "face": "FRONT"
+        },
+        {
+          "parent": 5,
+          "child": 6,
+          "face": "FRONT"
+        },
+        {
+          "parent": 4,
+          "child": 8,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 6,
+          "child": 9,
+          "face": "FRONT"
+        },
+        {
+          "parent": 4,
+          "child": 10,
+          "face": "TOP"
+        }
+      ]
+    },
+    "ctrl": [
+      0.1990508807933553,
+      1.0,
+      0.18292127171411243,
+      0.825891959028054,
+      -0.29110754994792204,
+      0.4808630253281756,
+      -0.5673734124527323,
+      -0.5958607612789195,
+      0.6685639958697003,
+      0.7056338446470083,
+      -0.5918558104628088,
+      1.0,
+      -0.7412625587891217,
+      -0.11206007564964043,
+      0.45006466069844864,
+      -0.28013182494667904,
+      0.21012730439959837,
+      0.009616998822059825,
+      0.9910456760564961,
+      -0.18868392340736753,
+      0.7417598909298351,
+      0.7410010841806097,
+      -0.4032454263407897,
+      1.0,
+      -0.10989814634553485,
+      0.4422089627457759,
+      -0.3472383217702409,
+      -0.9841456112115887,
+      -0.019595814550367407,
+      -0.5527886334882872,
+      -0.45555854775207216,
+      0.9447235788586025,
+      -0.5684942730310788,
+      0.44900209555204773,
+      1.0,
+      0.9383970921817697,
+      -1.0,
+      -0.5635863822607297,
+      0.13688555224296106,
+      0.07301406994209769
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "gap",
+    "condition": "fixed-75",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 18.0,
+    "num_modules": 10,
+    "seed": 45,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/gap_corrected",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

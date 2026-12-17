@@ -1,0 +1,2 @@
+generation,environment,encoding,condition,seed,best_fitness,mean_fitness,median_fitness,valid_rate,fall_rate,mean_modules,mean_bricks,mean_hinges,mean_brick_length_mm,mean_path_efficiency,mean_forward_displacement,mean_controller_effort
+1,low-ceiling,cppn,evolved-per-brick-length,44,2.0713111333168097,2.4007126999967157,2.425033318371228,1.0,0.03333333333333333,10.0,3.033333333333333,5.966666666666667,168.46284480509317,0.32472971967982384,0.1280704762125639,0.01950193089222752

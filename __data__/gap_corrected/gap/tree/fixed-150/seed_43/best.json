@@ -1,0 +1,191 @@
+{
+  "environment": "gap",
+  "encoding": "tree",
+  "condition": "fixed-150",
+  "seed": 43,
+  "fitness": 1.4850160811853412,
+  "metrics": {
+    "fitness": 1.4850160811853412,
+    "valid": true,
+    "forward_displacement": 0.5762903638236432,
+    "lateral_displacement": 0.11150638158517057,
+    "final_distance_to_target": NaN,
+    "path_length": 0.6636910231831599,
+    "path_efficiency": 0.8844159449845893,
+    "mean_speed": 0.039040648422538814,
+    "min_z": 0.09959900367867425,
+    "z_range": 0.028780971622126367,
+    "fell": false,
+    "controller_effort": 0.02705981792069844,
+    "modules": 11,
+    "bricks": 4,
+    "hinges": 6,
+    "mean_brick_length_mm": 150.0,
+    "std_brick_length_mm": 0.0,
+    "min_brick_length_mm": 150.0,
+    "max_brick_length_mm": 150.0
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.17644652647526837
+        },
+        "2": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "3": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.15434849993955108
+        },
+        "5": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "6": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "7": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.10087736282651771
+        },
+        "8": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "9": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.10458730116571907
+        },
+        "10": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "11": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 2,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 1,
+          "child": 3,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 5,
+          "face": "BACK"
+        },
+        {
+          "parent": 0,
+          "child": 6,
+          "face": "LEFT"
+        },
+        {
+          "parent": 2,
+          "child": 7,
+          "face": "FRONT"
+        },
+        {
+          "parent": 7,
+          "child": 8,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 7,
+          "child": 9,
+          "face": "FRONT"
+        },
+        {
+          "parent": 7,
+          "child": 10,
+          "face": "TOP"
+        },
+        {
+          "parent": 3,
+          "child": 11,
+          "face": "FRONT"
+        }
+      ]
+    },
+    "ctrl": [
+      -0.5629044261717872,
+      -0.1644518655179022,
+      -0.40622581715660444,
+      -0.3873736109962855,
+      0.13229652062906297,
+      0.6239167750789512,
+      -0.5165884730634908,
+      0.37581664446821594,
+      0.08510644218722785,
+      0.8734734998690294,
+      0.5627998040130596,
+      0.23487141386105548,
+      -0.01750064445444316,
+      -0.12440140255456697,
+      -0.11015546473991439,
+      -0.5321650079051873,
+      0.37527823247253755,
+      0.13111920486721662,
+      0.7497453357194042,
+      0.2318456512498277,
+      -0.6413709030946018,
+      -1.0,
+      -0.1618929864185622,
+      -0.7142533150932999,
+      0.29546285275076334,
+      -0.48559367068666537,
+      -0.09216736435171688,
+      0.18670782137150338,
+      1.0,
+      0.5917900854780412,
+      0.40019538653722897,
+      0.20756044357482,
+      -0.6013655687645717,
+      -0.21715323316502977,
+      1.0,
+      0.7779278044600444,
+      -0.13754114352597724,
+      0.460374373113199,
+      0.14899460894349445,
+      -0.3714996541788409
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "gap",
+    "condition": "fixed-150",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 18.0,
+    "num_modules": 10,
+    "seed": 43,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/gap_corrected",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

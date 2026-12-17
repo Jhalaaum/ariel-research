@@ -1,0 +1,15 @@
+{
+  "encoding": "cppn",
+  "environment": "gap",
+  "condition": "fixed-225",
+  "population_size": 30,
+  "generations": 30,
+  "duration": 15.0,
+  "num_modules": 10,
+  "seed": 45,
+  "length_mutation_rate": 0.1,
+  "length_sigma": 0.02,
+  "output_root": "__data__/body_brain_length_environment_matrix",
+  "visualize": false,
+  "eval_workers": 8
+}

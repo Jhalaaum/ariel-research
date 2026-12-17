@@ -1,0 +1,186 @@
+{
+  "environment": "step",
+  "encoding": "tree",
+  "condition": "evolved-global-length",
+  "seed": 46,
+  "fitness": 1.123650514325507,
+  "metrics": {
+    "fitness": 1.123650514325507,
+    "valid": true,
+    "forward_displacement": -0.011487799581368696,
+    "lateral_displacement": 0.016145543415995084,
+    "final_distance_to_target": NaN,
+    "path_length": 0.03603231575281883,
+    "path_efficiency": 0.5499327474408683,
+    "mean_speed": 0.0025737368394870594,
+    "min_z": 0.15150942210676613,
+    "z_range": 0.028571874759716176,
+    "fell": false,
+    "controller_effort": 0.012866232715661403,
+    "modules": 10,
+    "bricks": 7,
+    "hinges": 2,
+    "mean_brick_length_mm": 214.18012960597804,
+    "std_brick_length_mm": 5.684341886080802e-14,
+    "min_brick_length_mm": 214.1801296059781,
+    "max_brick_length_mm": 214.1801296059781
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.10950036915988101
+        },
+        "3": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "4": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.12621138052844957
+        },
+        "6": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.2145165850806124
+        },
+        "11": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "15": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.1290902822817872
+        },
+        "16": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.1345461634099162
+        },
+        "17": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.16352193003101922
+        },
+        "18": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.14569275909692495
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "LEFT"
+        },
+        {
+          "parent": 0,
+          "child": 3,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 4,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 4,
+          "child": 6,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 11,
+          "face": "LEFT"
+        },
+        {
+          "parent": 3,
+          "child": 15,
+          "face": "FRONT"
+        },
+        {
+          "parent": 6,
+          "child": 16,
+          "face": "LEFT"
+        },
+        {
+          "parent": 17,
+          "child": 18,
+          "face": "LEFT"
+        },
+        {
+          "parent": 0,
+          "child": 17,
+          "face": "BACK"
+        }
+      ]
+    },
+    "ctrl": [
+      0.698842601277999,
+      0.8589927498509765,
+      -0.33618872807650196,
+      -0.09373777328080593,
+      -0.6969798093951117,
+      1.0,
+      -0.9602063213264729,
+      0.8835529943595561,
+      -0.9361007442360338,
+      0.03523164374534382,
+      -0.1472161147404887,
+      0.674687428739682,
+      -1.0,
+      0.806201323782821,
+      -0.8278279200191355,
+      -0.889587882427087,
+      -1.0,
+      -0.023256412117339226,
+      -1.0,
+      0.8715261969535517,
+      0.46192623911959724,
+      0.5630461653207062,
+      0.0019000769015127816,
+      0.5395325930704782,
+      0.2666835753278765,
+      -0.7070298627022495,
+      0.3473056550637937,
+      0.18684869871461496,
+      -1.0,
+      -0.7862973119653369,
+      -0.25430689087087843,
+      1.0,
+      -1.0,
+      0.09273946836248476,
+      1.0,
+      0.5551584361960036,
+      -0.09244105909038668,
+      -1.0,
+      0.8234689801841647,
+      0.14875388169576204
+    ],
+    "length_gene": 0.9278675307065204
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "step",
+    "condition": "evolved-global-length",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 15.0,
+    "num_modules": 10,
+    "seed": 46,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/body_brain_length_environment_matrix",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "environment": "low-ceiling",
+  "encoding": "tree",
+  "condition": "evolved-per-brick-length",
+  "seed": 43,
+  "fitness": 1.8588427507485452,
+  "metrics": {
+    "fitness": 1.8588427507485452,
+    "valid": true,
+    "forward_displacement": 0.6579975230491251,
+    "lateral_displacement": 0.16452990926116703,
+    "final_distance_to_target": NaN,
+    "path_length": 0.8324332720122002,
+    "path_efficiency": 0.8147869023630707,
+    "mean_speed": 0.05945951942944287,
+    "min_z": 0.10091881128920023,
+    "z_range": 0.049470350213777006,
+    "fell": false,
+    "controller_effort": 0.02642321118400286,
+    "modules": 9,
+    "bricks": 4,
+    "hinges": 4,
+    "mean_brick_length_mm": 182.31929458979513,
+    "std_brick_length_mm": 22.67458041342515,
+    "min_brick_length_mm": 146.90153088808515,
+    "max_brick_length_mm": 207.526114625654
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "2": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "4": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "5": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.19499487013652805
+        },
+        "11": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.14690153088808514
+        },
+        "12": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.207526114625654
+        },
+        "10": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.17985466270891332
+        },
+        "13": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 2,
+          "face": "BACK"
+        },
+        {
+          "parent": 0,
+          "child": 4,
+          "face": "LEFT"
+        },
+        {
+          "parent": 2,
+          "child": 5,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 11,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 1,
+          "child": 12,
+          "face": "FRONT"
+        },
+        {
+          "parent": 5,
+          "child": 10,
+          "face": "FRONT"
+        },
+        {
+          "parent": 5,
+          "child": 13,
+          "face": "RIGHT"
+        }
+      ]
+    },
+    "ctrl": [
+      -0.8783907296345526,
+      0.7779525071499482,
+      -0.5476775863007024,
+      -1.0,
+      0.728078947770326,
+      0.6277545988069712,
+      -0.04389478892984083,
+      0.1168438673300922,
+      1.0,
+      0.18457695626292078,
+      0.2511657633498744,
+      1.0,
+      0.028700244603964697,
+      -0.4705161964249701,
+      -0.35288661124468435,
+      -1.0,
+      -0.01729438120892396,
+      0.2924095191014404,
+      -0.4748260115018405,
+      0.1855666290756569,
+      -0.44814098859075285,
+      -0.6668668853012341,
+      -0.5147636110609402,
+      -0.054480813882972726,
+      0.21369494235033026,
+      0.720718444858666,
+      -0.3880832629312688,
+      -0.797372903099687,
+      0.3981402298161498,
+      -1.0,
+      -0.3522725897105493,
+      -0.23746097381154557,
+      0.6525450650909115,
+      -0.03697769134610707,
+      -1.0,
+      0.6224435937822208,
+      -0.7734000125233105,
+      -0.07919433771308404,
+      -1.0,
+      1.0
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "low-ceiling",
+    "condition": "evolved-per-brick-length",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 15.0,
+    "num_modules": 10,
+    "seed": 43,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/body_brain_length_environment_matrix",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

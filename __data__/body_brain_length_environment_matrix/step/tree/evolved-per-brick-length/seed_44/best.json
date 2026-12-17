@@ -1,0 +1,174 @@
+{
+  "environment": "step",
+  "encoding": "tree",
+  "condition": "evolved-per-brick-length",
+  "seed": 44,
+  "fitness": 1.1132352430963395,
+  "metrics": {
+    "fitness": 1.1132352430963395,
+    "valid": true,
+    "forward_displacement": 0.08543312610219969,
+    "lateral_displacement": 0.047669636688520756,
+    "final_distance_to_target": NaN,
+    "path_length": 0.10052154157622428,
+    "path_efficiency": 0.9732498762064974,
+    "mean_speed": 0.007180110112587449,
+    "min_z": 0.0999123688572142,
+    "z_range": 0.08513887057620699,
+    "fell": true,
+    "controller_effort": 0.008712179016935738,
+    "modules": 9,
+    "bricks": 5,
+    "hinges": 3,
+    "mean_brick_length_mm": 159.37952458369827,
+    "std_brick_length_mm": 44.057217849640175,
+    "min_brick_length_mm": 105.69577098122015,
+    "max_brick_length_mm": 210.64780412779743
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.10569577098122016
+        },
+        "6": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "11": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.19859032143939506
+        },
+        "12": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.21064780412779743
+        },
+        "13": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "14": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.10951461151722085
+        },
+        "15": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "16": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.1724491148528579
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "LEFT"
+        },
+        {
+          "parent": 0,
+          "child": 6,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 11,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 11,
+          "child": 12,
+          "face": "FRONT"
+        },
+        {
+          "parent": 13,
+          "child": 14,
+          "face": "FRONT"
+        },
+        {
+          "parent": 14,
+          "child": 15,
+          "face": "FRONT"
+        },
+        {
+          "parent": 6,
+          "child": 13,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 16,
+          "face": "LEFT"
+        }
+      ]
+    },
+    "ctrl": [
+      -0.9633818615664622,
+      -1.0,
+      -0.16248369605666355,
+      -0.7085843354115149,
+      -1.0,
+      -0.07194660538055359,
+      0.551296863059314,
+      0.5460400955153261,
+      -1.0,
+      0.4027860340803776,
+      0.6133678475863356,
+      -0.653645738459973,
+      -1.0,
+      -0.5798602778591662,
+      -0.10725534425686417,
+      0.4132794140683442,
+      -0.20959980617318463,
+      0.39215070302681465,
+      1.0,
+      0.7347256104340669,
+      -0.9899047043575271,
+      0.16633012598827698,
+      -0.2576606375361087,
+      -0.478491380384913,
+      1.0,
+      -1.0,
+      1.0,
+      0.24049767927707982,
+      -1.0,
+      -0.6548889638035844,
+      0.9447332207914363,
+      -0.919334818709473,
+      -0.7072911275483472,
+      0.7505619163891939,
+      -0.3878250380770828,
+      1.0,
+      -0.6640257742757136,
+      -0.27392115348840573,
+      0.9035259520668125,
+      0.46074551330038876
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "step",
+    "condition": "evolved-per-brick-length",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 15.0,
+    "num_modules": 10,
+    "seed": 44,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/body_brain_length_environment_matrix",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

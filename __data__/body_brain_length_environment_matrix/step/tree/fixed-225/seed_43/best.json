@@ -1,0 +1,212 @@
+{
+  "environment": "step",
+  "encoding": "tree",
+  "condition": "fixed-225",
+  "seed": 43,
+  "fitness": 1.4159664520448938,
+  "metrics": {
+    "fitness": 1.4159664520448938,
+    "valid": true,
+    "forward_displacement": 0.3578101747142285,
+    "lateral_displacement": 0.2707136676793542,
+    "final_distance_to_target": NaN,
+    "path_length": 0.6519061214603444,
+    "path_efficiency": 0.6882590676007199,
+    "mean_speed": 0.04656472296145318,
+    "min_z": 0.12517941160077092,
+    "z_range": 0.009941377248050609,
+    "fell": false,
+    "controller_effort": 0.02829486611482499,
+    "modules": 13,
+    "bricks": 7,
+    "hinges": 5,
+    "mean_brick_length_mm": 225.0,
+    "std_brick_length_mm": 0.0,
+    "min_brick_length_mm": 225.0,
+    "max_brick_length_mm": 225.0
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.13152922141737963
+        },
+        "2": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "3": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.18513233078667457
+        },
+        "7": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "8": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.08441591410433724
+        },
+        "9": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.127371497950858
+        },
+        "11": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.08250865678908048
+        },
+        "13": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.16304043205779312
+        },
+        "14": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "15": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.17404525367160428
+        },
+        "16": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "17": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "BACK"
+        },
+        {
+          "parent": 1,
+          "child": 2,
+          "face": "LEFT"
+        },
+        {
+          "parent": 1,
+          "child": 3,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 7,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 0,
+          "child": 9,
+          "face": "LEFT"
+        },
+        {
+          "parent": 2,
+          "child": 8,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 11,
+          "face": "TOP"
+        },
+        {
+          "parent": 11,
+          "child": 13,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 14,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 15,
+          "child": 16,
+          "face": "LEFT"
+        },
+        {
+          "parent": 15,
+          "child": 17,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 11,
+          "child": 15,
+          "face": "BOTTOM"
+        }
+      ]
+    },
+    "ctrl": [
+      0.2579699954409159,
+      -0.9870046388470063,
+      -0.5760911385704389,
+      -0.6570025215288597,
+      0.38534352734112265,
+      0.8829832830507582,
+      0.8740840815543218,
+      0.10447937485187858,
+      -0.151559003486975,
+      0.35986870257989434,
+      0.6473336276159873,
+      1.0,
+      -0.14723650261572743,
+      0.13345742781778575,
+      0.5910869933427023,
+      -0.02865490389835248,
+      -0.39775861882931257,
+      0.8370596819836243,
+      1.0,
+      -0.9529427043593179,
+      0.04390934169317806,
+      0.3328729941481278,
+      -0.3395670125132325,
+      1.0,
+      0.12481622711785699,
+      1.0,
+      0.5785183622116659,
+      -0.9457496216788985,
+      0.4437203297145402,
+      -0.6960126951981439,
+      1.0,
+      -0.16017083902098317,
+      0.9618571131840935,
+      0.7934977496931426,
+      1.0,
+      0.6897445409540004,
+      -1.0,
+      -0.551419624763061,
+      -0.9420948584438846,
+      0.7409908660017046
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "step",
+    "condition": "fixed-225",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 15.0,
+    "num_modules": 10,
+    "seed": 43,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/body_brain_length_environment_matrix",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

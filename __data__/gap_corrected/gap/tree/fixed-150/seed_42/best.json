@@ -1,0 +1,188 @@
+{
+  "environment": "gap",
+  "encoding": "tree",
+  "condition": "fixed-150",
+  "seed": 42,
+  "fitness": 1.2063527351677075,
+  "metrics": {
+    "fitness": 1.2063527351677075,
+    "valid": true,
+    "forward_displacement": 0.84365615527633,
+    "lateral_displacement": 0.06893637808606078,
+    "final_distance_to_target": NaN,
+    "path_length": 1.2509081736707952,
+    "path_efficiency": 0.6766826963513778,
+    "mean_speed": 0.0735828337453409,
+    "min_z": 0.08988876972908158,
+    "z_range": 0.09206927323103425,
+    "fell": false,
+    "controller_effort": 0.025193761736784136,
+    "modules": 11,
+    "bricks": 1,
+    "hinges": 9,
+    "mean_brick_length_mm": 150.0,
+    "std_brick_length_mm": 0.0,
+    "min_brick_length_mm": 150.0,
+    "max_brick_length_mm": 150.0
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "2": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "3": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "4": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "6": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "8": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "9": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        },
+        "11": {
+          "type": "HINGE",
+          "rotation": "DEG_90"
+        },
+        "12": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.1751679172198007
+        },
+        "13": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "LEFT"
+        },
+        {
+          "parent": 1,
+          "child": 2,
+          "face": "FRONT"
+        },
+        {
+          "parent": 2,
+          "child": 3,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 4,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 6,
+          "face": "BACK"
+        },
+        {
+          "parent": 4,
+          "child": 8,
+          "face": "FRONT"
+        },
+        {
+          "parent": 8,
+          "child": 9,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 11,
+          "face": "RIGHT"
+        },
+        {
+          "parent": 12,
+          "child": 13,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 3,
+          "child": 12,
+          "face": "FRONT"
+        }
+      ]
+    },
+    "ctrl": [
+      0.4253646804565492,
+      -0.42557917403590395,
+      0.0499334259176312,
+      -1.0,
+      -1.0,
+      -0.7107614782471179,
+      -0.7363555644269579,
+      1.0,
+      0.19909844611401062,
+      0.280256448451481,
+      -0.46472192010684865,
+      -0.12285329557047658,
+      0.21555359158152446,
+      0.5200299434880697,
+      1.0,
+      -0.23279028419904196,
+      0.7285211274238668,
+      -1.0,
+      0.7890789102194297,
+      -0.4315152575119627,
+      -0.5864566860996224,
+      -0.6196281376736714,
+      0.32572842552716486,
+      1.0,
+      -0.4237942809242835,
+      0.1718783508908588,
+      -0.9502810172274874,
+      0.11817954838411582,
+      1.0,
+      -0.7594897366532227,
+      -0.4570790898578798,
+      -1.0,
+      0.9340979377379806,
+      -0.7348123195918352,
+      0.7321263544117586,
+      -0.028507537128272475,
+      -0.15473598723025322,
+      0.3950930202987598,
+      -1.0,
+      0.0008575560788208758
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "gap",
+    "condition": "fixed-150",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 18.0,
+    "num_modules": 10,
+    "seed": 42,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/gap_corrected",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

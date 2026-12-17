@@ -1,0 +1,155 @@
+{
+  "environment": "gap",
+  "encoding": "tree",
+  "condition": "evolved-per-brick-length",
+  "seed": 44,
+  "fitness": 0.3568233523545553,
+  "metrics": {
+    "fitness": 0.3568233523545553,
+    "valid": true,
+    "forward_displacement": 0.22676550458491157,
+    "lateral_displacement": 0.062327593400587106,
+    "final_distance_to_target": NaN,
+    "path_length": 0.24318118481080264,
+    "path_efficiency": 0.9670776553252413,
+    "mean_speed": 0.017370084629343047,
+    "min_z": 0.13147835402240868,
+    "z_range": 0.008351955306453912,
+    "fell": false,
+    "controller_effort": 0.008340484862171704,
+    "modules": 7,
+    "bricks": 4,
+    "hinges": 2,
+    "mean_brick_length_mm": 142.0687200679024,
+    "std_brick_length_mm": 55.39094768847057,
+    "min_brick_length_mm": 75.96771316363494,
+    "max_brick_length_mm": 219.09172117735886
+  },
+  "genotype": {
+    "morph": {
+      "nodes": {
+        "0": {
+          "type": "CORE",
+          "rotation": "DEG_0"
+        },
+        "1": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.10569577098122016
+        },
+        "3": {
+          "type": "HINGE",
+          "rotation": "DEG_45"
+        },
+        "5": {
+          "type": "BRICK",
+          "rotation": "DEG_90",
+          "length": 0.16751967494939568
+        },
+        "8": {
+          "type": "BRICK",
+          "rotation": "DEG_0",
+          "length": 0.21909172117735887
+        },
+        "9": {
+          "type": "BRICK",
+          "rotation": "DEG_45",
+          "length": 0.07596771316363495
+        },
+        "10": {
+          "type": "HINGE",
+          "rotation": "DEG_0"
+        }
+      },
+      "edges": [
+        {
+          "parent": 0,
+          "child": 1,
+          "face": "LEFT"
+        },
+        {
+          "parent": 3,
+          "child": 5,
+          "face": "FRONT"
+        },
+        {
+          "parent": 0,
+          "child": 8,
+          "face": "FRONT"
+        },
+        {
+          "parent": 1,
+          "child": 3,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 8,
+          "child": 9,
+          "face": "BOTTOM"
+        },
+        {
+          "parent": 1,
+          "child": 10,
+          "face": "LEFT"
+        }
+      ]
+    },
+    "ctrl": [
+      -0.529515642236999,
+      -0.5407992364770217,
+      -1.0,
+      1.0,
+      0.7503345551872425,
+      -0.9684546215923867,
+      -1.0,
+      -0.24176476922002585,
+      -1.0,
+      0.18479750077022206,
+      -0.5847222973263091,
+      0.24829130198573568,
+      -0.09834598643997472,
+      0.8005349716767425,
+      -0.05426145749833574,
+      0.36751639570804157,
+      0.43265471128540967,
+      0.33863663621151807,
+      1.0,
+      0.12286330837431925,
+      0.37934994573428793,
+      -0.8307266852470705,
+      0.26006917622705683,
+      0.7928036833655279,
+      0.31443049247127514,
+      -0.31340031825129394,
+      0.4090307769201151,
+      0.780667066088393,
+      0.04580537396657369,
+      -0.6316956247116452,
+      0.05307409138660277,
+      -0.5854491691766397,
+      -0.5862798393231377,
+      -0.15803056691917916,
+      1.0,
+      0.9760077789103787,
+      0.368701412859492,
+      -0.028679322393969205,
+      0.38769077687443987,
+      1.0
+    ]
+  },
+  "config": {
+    "encoding": "tree",
+    "environment": "gap",
+    "condition": "evolved-per-brick-length",
+    "population_size": 30,
+    "generations": 30,
+    "duration": 15.0,
+    "num_modules": 10,
+    "seed": 44,
+    "length_mutation_rate": 0.1,
+    "length_sigma": 0.02,
+    "output_root": "__data__/body_brain_length_environment_matrix",
+    "visualize": false,
+    "eval_workers": 8
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "encoding": "nde",
+  "environment": "gap",
+  "condition": "fixed-150",
+  "population_size": 10,
+  "generations": 5,
+  "duration": 15.0,
+  "num_modules": 10,
+  "seed": 42,
+  "length_mutation_rate": 0.1,
+  "length_sigma": 0.02,
+  "output_root": "__data__/body_brain_length_environment_matrix",
+  "visualize": true
+}

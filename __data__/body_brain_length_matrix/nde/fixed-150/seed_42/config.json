@@ -1,0 +1,13 @@
+{
+  "encoding": "nde",
+  "condition": "fixed-150",
+  "population_size": 8,
+  "generations": 2,
+  "duration": 5.0,
+  "num_modules": 10,
+  "seed": 42,
+  "length_mutation_rate": 0.1,
+  "length_sigma": 0.02,
+  "output_root": "__data__/body_brain_length_matrix",
+  "visualize": false
+}
